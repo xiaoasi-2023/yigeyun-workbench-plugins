@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "plugins": {
+    "@yigeyun/smart-scheduling": {
+      "releases": [
+        {
+          "version": "0.1.11",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.11",
+          "filename": "yigeyun-smart-scheduling-0.1.11.tgz",
+          "sha256": "2903528768098cf89998e07b1aa6ec88a22da56b7561ac801fd057b8ed636698",
+          "sizeBytes": 93862,
+          "publishedAt": "2026-12-11",
+          "notes": {
+            "zh": "对话内集中确认排产方案并实时展示进度；同一产品按剩余量分批排产，原批等待原料不阻止新批次，同次请求重试沿用原批次。需从插件市场下载安装后使用。",
+            "en": "Confirm scheduling plans in the conversation and track progress live. Create separate batches within remaining quantities, retain the original batch on request retries, and install independently from the marketplace."
+          }
+        }
+      ]
+    },
+    "@yigeyun/market-sync": {
+      "releases": [
+        {
+          "version": "0.3.3",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "market-sync-v0.3.3",
+          "filename": "yigeyun-market-sync-0.3.3.tgz",
+          "sha256": "74b3b2a9a1c0a1d3f7118297288295048da08d96f2bf478ab7e0d20f9da18b46",
+          "sizeBytes": 19895,
+          "publishedAt": "2026-12-09",
+          "notes": {
+            "zh": "仅企业管理员可配置和执行同步；修正其他配置已同步同日行情时，手动确认仍被跳过的问题，并细化跳过原因。",
+            "en": "Restrict sync settings and execution to enterprise administrators; allow confirmed manual changes after another configuration synced the same quote."
+          }
+        },
+        {
+          "version": "0.3.2",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "market-sync-v0.3.2",
+          "filename": "yigeyun-market-sync-0.3.2.tgz",
+          "sha256": "c604c5097854686a60565e1e688568452ebbd36ef334199b6ac21d85226c6413",
+          "sizeBytes": 19205,
+          "publishedAt": "2026-12-09",
+          "notes": {
+            "zh": "复用已连接的 ERP 店铺，取消重复授权；保留员工改价权限，切换账号后需重新保存原料绑定。",
+            "en": "Reuse connected ERP shops without separate consent; keep employee price permissions and explicitly save mappings after an account change."
+          }
+        },
+        {
+          "version": "0.3.1",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "market-sync-v0.3.1",
+          "filename": "yigeyun-market-sync-0.3.1.tgz",
+          "sha256": "4387bd00e9f4b7d795e158d0c52e87f9bb5e9c887baa1bf97303700205515d1e",
+          "sizeBytes": 19044,
+          "publishedAt": "2026-12-08",
+          "notes": {
+            "zh": "支持按店铺绑定长江现货品种与 ERP 原料、设置正负差价、立即同步和 Harness 自动化任务。",
+            "en": "Map Changjiang spot quotes to ERP materials per shop, apply positive or negative adjustments, and sync on demand or with Harness Automations."
+          }
+        }
+      ]
+    },
+    "@yigeyun/project-knowledge": {
+      "releases": [
+        {
+          "version": "0.1.1",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "knowledge-v0.1.1",
+          "filename": "yigeyun-project-knowledge-0.1.1.tgz",
+          "sha256": "a0a8adb192fdc469cd1e226a4078b6df4d27cbeb3b15bcdd45026778ec4226cc",
+          "sizeBytes": 234622527,
+          "publishedAt": "2026-12-14",
+          "notes": {
+            "zh": "修复 Windows 桌面端打开企业知识库时正文空白的问题。",
+            "en": "Fix the blank enterprise knowledge base panel in the Windows desktop workbench."
+          }
+        },
+        {
+          "version": "0.1.0",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "knowledge-v0.1.0",
+          "filename": "yigeyun-project-knowledge-0.1.0.tgz",
+          "sha256": "4509aab96baa659fada9dedae07006263e96200cbb672e83d1605c6c7d8b36e0",
+          "sizeBytes": 234621932,
+          "publishedAt": "2026-12-14",
+          "notes": {
+            "zh": "按需安装本机知识库，支持资料导入、原文查证、3D 图谱、复核与持续学习。",
+            "en": "Install the local knowledge library on demand, including source-grounded Q&A, the 3D graph, review and learning."
+          }
+        }
+      ]
+    }
+  }
+}
