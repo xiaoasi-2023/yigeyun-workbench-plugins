@@ -1,6 +1,6 @@
 # 依格云智能 AI 插件发布
 
-支持 GitHub 插件源的工作台在「插件 · 技能」里安装和更新可选插件。插件市场读取主分支的版本目录，从对应 GitHub Release 下载 `.tgz` 安装包。 [版本目录](catalog.json)
+本仓库保留依格云智能 AI 插件的公开版本目录和 GitHub Release 副本。新版工作台默认从阿里云 OSS 的 `platform-saas-api/ai-workbench/plugins/` 下载目录和安装包；仍使用 GitHub 插件源的旧版继续读取本仓库。 [版本目录](catalog.json)
 
 | 插件 | 包名 | 当前版本 | 工作台版本要求 |
 | --- | --- | --- | --- |
@@ -17,3 +17,9 @@
 3. 在 `releases/` 保存说明，将 `version`、`enginesDsh`、`tag`、`filename`、`sha256`、`sizeBytes`、`publishedAt` 和中英文 `notes` 登记到 `catalog.json`。目录用 `schemaVersion: 1`，以 npm 包名索引版本。发布目录后，在支持此仓库的工作台核对安装或更新。
 
 工作台校验安装包的大小、SHA-256、包名和版本，并按兼容范围选版本。更新失败时使用已校验的本地缓存恢复原有插件。
+
+## OSS 与 GitHub 双份交付
+
+Codex 负责构建、校验、整理双份材料及上传 GitHub，用户通过 OSS Browser 手动上传 OSS。同一插件版本在两边使用相同字节和 SHA-256；先上传 `plugins/<插件名>/<版本>/<文件名>.tgz`，确认可下载后最后更新 `plugins/catalog.json`。复用已有同摘要的 GitHub 附件，禁止用不同内容覆盖已发布版本。
+
+本机统一发布入口为桌面源码仓库的 `company/updates/README.zh.md`；它维护打包命令、OSS 完整路径、双方职责和验收顺序。
