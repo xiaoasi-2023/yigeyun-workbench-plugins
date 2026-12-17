@@ -64,6 +64,19 @@
     "@yigeyun/project-knowledge": {
       "releases": [
         {
+          "version": "0.1.2",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "knowledge-v0.1.2",
+          "filename": "yigeyun-project-knowledge-0.1.2.tgz",
+          "sizeBytes": 238892446,
+          "sha256": "813692fa3078704b0395e97698c38fe4bb6e763cc3f9639d9df7bd1ce277188d",
+          "publishedAt": "2026-12-17",
+          "notes": {
+            "zh": "补齐本机分词词典，修复新电脑知识服务启动失败；同时修复重复打开知识库时正文空白。",
+            "en": "Bundle local segmentation dictionaries to fix knowledge startup on new computers, and fix a blank page when reopening the library."
+          }
+        },
+        {
           "version": "0.1.1",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "knowledge-v0.1.1",
