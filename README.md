@@ -5,7 +5,7 @@
 | 插件 | 包名 | 当前版本 | 工作台版本要求 |
 | --- | --- | --- | --- |
 | 长江现货价格同步 | `@yigeyun/market-sync` | 0.3.3 | `>=0.2.2-rc.5 <0.3.0` |
-| 智能排产 | `@yigeyun/smart-scheduling` | 0.1.11 | `>=0.2.2-rc.5 <0.3.0` |
+| 智能排产 | `@yigeyun/smart-scheduling` | 0.1.12 | `>=0.2.2-rc.5 <0.3.0` |
 | 企业知识库 | `@yigeyun/project-knowledge` | 0.1.2 | `>=0.2.2-rc.5 <0.3.0` |
 
 历史版本和安装包可在发行页查看。 [GitHub Releases](https://github.com/xiaoasi-2023/yigeyun-workbench-plugins/releases)

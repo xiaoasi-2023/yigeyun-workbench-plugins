@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.12",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.12",
+          "filename": "yigeyun-smart-scheduling-0.1.12.tgz",
+          "sha256": "da13d934d1e0a5a2da7804bb0a4d4ee817ca0cd5c13680b12c935b4271575af7",
+          "sizeBytes": 93926,
+          "publishedAt": "2026-12-17",
+          "notes": {
+            "en": "Follow the ERP native forecast's sufficient or insufficient evaluations, retain the approved shortage policy and resume saved plans without duplicates.",
+            "zh": "原料判断以 ERP 原生预估的满足／不足为准，缺料沿用已确认方案，继续原任务复用已保存计划，避免重复建单。"
+          }
+        },
+        {
           "version": "0.1.11",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.11",
