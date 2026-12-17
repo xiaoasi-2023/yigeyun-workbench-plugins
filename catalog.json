@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.13",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.13",
+          "filename": "yigeyun-smart-scheduling-0.1.13.tgz",
+          "sha256": "1a16320fcb6f2750c0f36143c8eacfde41b66904731d861aecdba3c3ffafdf01",
+          "sizeBytes": 95895,
+          "publishedAt": "2026-12-17",
+          "notes": {
+            "en": "Route saved scheduling tasks back to native execution and prevent legacy material queries or historical unit warnings from replacing the current forecast.",
+            "zh": "继续已有任务时强制回到原生排产核验，拦截旧缺料查询旁路；历史单位提示不再作为修改基础单位或停止任务的依据。"
+          }
+        },
+        {
           "version": "0.1.12",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.12",
