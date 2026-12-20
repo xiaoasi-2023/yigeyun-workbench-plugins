@@ -133,6 +133,19 @@
     "@yigeyun/smart-quotation": {
       "releases": [
         {
+          "version": "0.1.14",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.14",
+          "filename": "yigeyun-smart-quotation-0.1.14.tgz",
+          "sha256": "3bda32bf097a210ffc9900566eecfb959d58466514263350ec7538ef12d7e4ba",
+          "sizeBytes": 388664,
+          "publishedAt": "2026-12-20",
+          "notes": {
+            "zh": "图片导入的明细备注默认留空，不再自动写入图片数量单位和单价；型号、数量及 ERP 报价规则照常使用。",
+            "en": "Leave image-import line remarks empty instead of inserting recognized units and source prices; retain models, quantities and ERP pricing rules."
+          }
+        },
+        {
           "version": "0.1.13",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-quotation-v0.1.13",
