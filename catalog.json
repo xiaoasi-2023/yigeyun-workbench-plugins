@@ -129,6 +129,23 @@
           }
         }
       ]
+    },
+    "@yigeyun/smart-quotation": {
+      "releases": [
+        {
+          "version": "0.1.13",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.13",
+          "filename": "yigeyun-smart-quotation-0.1.13.tgz",
+          "sha256": "238b5ffa00af0eca427aba215261dc2e24bb40e7412fd698bc02e6c8c837e951",
+          "sizeBytes": 388307,
+          "publishedAt": "2026-12-20",
+          "notes": {
+            "zh": "智能报价独立插件：文字、表格或图片导入，按需选择型号并继续生成；支持关联客户、标记成单、报价图片及 Excel 导出。需先升级桌面至 0.2.2-rc.8。",
+            "en": "Independent smart quotation: import text, tables or images, select products and continue quotation creation; associate customers, mark won and export images or Excel. Upgrade Desktop to 0.2.2-rc.8 first."
+          }
+        }
+      ]
     }
   }
 }

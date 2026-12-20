@@ -7,6 +7,9 @@
 | 长江现货价格同步 | `@yigeyun/market-sync` | 0.3.3 | `>=0.2.2-rc.5 <0.3.0` |
 | 智能排产 | `@yigeyun/smart-scheduling` | 0.1.13 | `>=0.2.2-rc.5 <0.3.0` |
 | 企业知识库 | `@yigeyun/project-knowledge` | 0.1.2 | `>=0.2.2-rc.5 <0.3.0` |
+| 智能报价 | `@yigeyun/smart-quotation` | 0.1.13 | 桌面 `>=0.2.2-rc.8`；内置 Harness `>=0.2.2-rc.5 <0.3.0` |
+
+智能报价需要桌面 `0.2.2-rc.8` 提供原生报价工作区接口。客户先升级桌面，再从插件市场安装；后续报价功能通过插件独立更新。[智能报价发行说明](releases/smart-quotation-v0.1.13.md)
 
 历史版本和安装包可在发行页查看。 [GitHub Releases](https://github.com/xiaoasi-2023/yigeyun-workbench-plugins/releases)
 
