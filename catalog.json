@@ -133,6 +133,19 @@
     "@yigeyun/smart-quotation": {
       "releases": [
         {
+          "version": "0.1.15",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.15",
+          "filename": "yigeyun-smart-quotation-0.1.15.tgz",
+          "sha256": "375909b810e99905d4943a11c41077ad0577a24450919807437795f3f23eb9e7",
+          "sizeBytes": 388479,
+          "publishedAt": "2026-12-20",
+          "notes": {
+            "zh": "新对话仅提供新建报价、图片报价和 Excel 报价入口，不再假定已有当前报价；保留图片导入备注默认留空的修复。",
+            "en": "Offer only new, image and Excel quotation starters in a new conversation without assuming an existing draft; retain empty remarks for image imports."
+          }
+        },
+        {
           "version": "0.1.14",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-quotation-v0.1.14",
