@@ -90,6 +90,19 @@
     "@yigeyun/project-knowledge": {
       "releases": [
         {
+          "version": "0.1.3",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "knowledge-v0.1.3",
+          "filename": "yigeyun-project-knowledge-0.1.3.tgz",
+          "sizeBytes": 238997575,
+          "sha256": "db22d03b9ca2982f4d833fdf673a8a5261700230af03f826a8bc01baa7b342f9",
+          "publishedAt": "2026-12-21",
+          "notes": {
+            "zh": "补齐已安装列表的中文名称和简介，显示「企业知识库」，保留现有知识库功能。",
+            "en": "Add localized titles and descriptions to the installed plugin list while retaining existing knowledge features."
+          }
+        },
+        {
           "version": "0.1.2",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "knowledge-v0.1.2",
@@ -132,6 +145,19 @@
     },
     "@yigeyun/smart-quotation": {
       "releases": [
+        {
+          "version": "0.1.17",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.17",
+          "filename": "yigeyun-smart-quotation-0.1.17.tgz",
+          "sizeBytes": 388239,
+          "sha256": "94443ed04caaf33d562709e3622b714007e9b5cef0cf44a9306463fbced83a2c",
+          "publishedAt": "2026-12-21",
+          "notes": {
+            "zh": "补齐已安装列表的中文名称和简介，显示「智能报价」，保留现有报价功能。",
+            "en": "Add localized titles and descriptions to the installed plugin list while retaining existing quotation behavior."
+          }
+        },
         {
           "version": "0.1.16",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
