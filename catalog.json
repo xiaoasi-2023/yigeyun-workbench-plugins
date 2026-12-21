@@ -133,6 +133,19 @@
     "@yigeyun/smart-quotation": {
       "releases": [
         {
+          "version": "0.1.16",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.16",
+          "filename": "yigeyun-smart-quotation-0.1.16.tgz",
+          "sha256": "92b373ce279d3030641ad23374e75129273504e9517b6ba0920217720d7b2b99",
+          "sizeBytes": 389924,
+          "publishedAt": "2026-12-21",
+          "notes": {
+            "zh": "新生成报价直接从完成弹窗导出图片或Excel，已有报价保留搜索；先关闭撞单分析再继续操作，无法关闭或仍有窗口遮挡时停止，避免穿透点击。",
+            "en": "Export newly saved quotations directly from their completion panel while retaining search for existing orders. Close collision analysis first and stop on failed closure or another blocking window to prevent click-through."
+          }
+        },
+        {
           "version": "0.1.15",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-quotation-v0.1.15",
