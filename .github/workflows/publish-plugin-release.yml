@@ -1,0 +1,88 @@
+name: Publish plugin release
+
+on:
+  push:
+    tags:
+      - 'smart-quotation-v*'
+      - 'knowledge-v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: plugin-release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'xiaoasi-2023/yigeyun-workbench-plugins'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      RELEASE_TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download and verify the OSS archive
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import urllib.parse
+          import urllib.request
+
+          tag = os.environ['RELEASE_TAG']
+          if not re.fullmatch(r'(smart-quotation|knowledge)-v[0-9]+\.[0-9]+\.[0-9]+', tag):
+              raise SystemExit('Unsupported plugin tag')
+          manifest = json.loads(Path(f'releases/{tag}.json').read_text(encoding='utf-8'))
+          if manifest['tag'] != tag:
+              raise SystemExit('Manifest tag mismatch')
+          filename = manifest['filename']
+          if not re.fullmatch(r'[a-z0-9][a-z0-9.-]*\.tgz', filename):
+              raise SystemExit('Invalid archive filename')
+          url = urllib.parse.urlsplit(manifest['url'])
+          if (url.scheme != 'https'
+                  or url.netloc != 'platform-saas-api.oss-cn-hangzhou.aliyuncs.com'
+                  or not url.path.startswith('/ai-workbench/plugins/')
+                  or url.path.rsplit('/', 1)[-1] != filename
+                  or url.query or url.fragment):
+              raise SystemExit('Expected a public versioned OSS archive')
+          expected_size = manifest['sizeBytes']
+          expected_digest = manifest['sha256']
+          if (type(expected_size) is not int or expected_size <= 0
+                  or not re.fullmatch(r'[0-9a-f]{64}', expected_digest)):
+              raise SystemExit('Invalid archive size or SHA-256')
+          if not Path(f'releases/{tag}.md').is_file():
+              raise SystemExit('Release notes are missing')
+          destination = Path(os.environ['RUNNER_TEMP']) / 'plugin-release' / filename
+          destination.parent.mkdir(parents=True, exist_ok=True)
+          digest = hashlib.sha256()
+          size = 0
+          with urllib.request.urlopen(manifest['url'], timeout=90) as response, destination.open('xb') as output:
+              while chunk := response.read(1024 * 1024):
+                  size += len(chunk)
+                  if size > expected_size:
+                      raise SystemExit('Archive exceeds the declared size')
+                  digest.update(chunk)
+                  output.write(chunk)
+          if size != expected_size or digest.hexdigest() != expected_digest:
+              raise SystemExit('Archive size or SHA-256 mismatch; release not created')
+          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as output:
+              output.write(f'RELEASE_ASSET={destination}\n')
+          print(f'Verified {filename}: {size} bytes, SHA-256 {digest.hexdigest()}')
+          PY
+      - name: Create the GitHub release with the verified asset
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$RELEASE_TAG" "$RELEASE_ASSET" \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --latest=false \
+            --title "$RELEASE_TAG" --notes-file "releases/$RELEASE_TAG.md"

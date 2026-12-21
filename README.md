@@ -21,6 +21,12 @@
 
 工作台校验安装包的大小、SHA-256、包名和版本，并按兼容范围选版本。更新失败时使用已校验的本地缓存恢复原有插件。
 
+### 从 OSS 发布 GitHub 副本
+
+智能报价和企业知识库可通过 `Publish plugin release` 工作流发布 GitHub 副本。先上传并校验 OSS 的版本包，再在 `releases/<标签>.json` 登记该公开包的 URL、文件名、字节数和 SHA-256，并提供同名 `.md` 发行说明。提交推送后，创建并推送对应的 `smart-quotation-v<版本>` 或 `knowledge-v<版本>` 标签。
+
+工作流只读取该标签提交中的发行记录，下载 OSS 包并核对大小与摘要，通过后使用当前任务的 `GITHUB_TOKEN` 创建带附件的 Release；校验失败不创建发行版，已有发行版不覆盖。它不上传 OSS、不更新插件目录，也不需要在本机保存 GitHub 发布令牌。两处公开附件均核验通过后，再更新 GitHub 和 OSS 的 `catalog.json`，并核对 OSS 清单缓存头。
+
 ## OSS 与 GitHub 双份交付
 
 Codex 负责构建、校验、整理双份材料及上传 GitHub。OSS 默认由用户手动上传；明确授权时可由 Codex 在已登录的 OSS Browser 中代操作。同一插件版本在两边使用相同字节和 SHA-256；先上传 `plugins/<插件名>/<版本>/<文件名>.tgz`，确认可下载后最后更新 `plugins/catalog.json` 并核对缓存头。复用已有同摘要的 GitHub 附件，禁止用不同内容覆盖已发布版本。
