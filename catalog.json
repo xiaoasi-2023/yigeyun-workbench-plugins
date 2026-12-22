@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.14",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.14",
+          "filename": "yigeyun-smart-scheduling-0.1.14.tgz",
+          "sizeBytes": 97190,
+          "sha256": "84a7a37c4f7b3ce8e558f9f81ec61725dcc10ee00b9282ab5242ae07e4eb539b",
+          "publishedAt": "2026-12-22",
+          "notes": {
+            "en": "Reuse the verified scheduling master window across consecutive steps in one tool call, reducing repeated searches while preserving fresh forecasts and stopping on identity changes or unknown writes.",
+            "zh": "同一次排产操作连续复用已核对的主窗口，减少重复关闭、搜索和打开；保留最新原料预估，身份变化或保存结果不明时停止并保留现场。"
+          }
+        },
+        {
           "version": "0.1.13",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.13",
@@ -145,6 +158,19 @@
     },
     "@yigeyun/smart-quotation": {
       "releases": [
+        {
+          "version": "0.1.18",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.18",
+          "filename": "yigeyun-smart-quotation-0.1.18.tgz",
+          "sizeBytes": 420955,
+          "sha256": "4f4885cee5cb26722a93643629559356b829bb14ded1c46553c0b1f0ed8f3583",
+          "publishedAt": "2026-12-22",
+          "notes": {
+            "zh": "补齐报价行删除换品、自定义价与批量调价、原单追加清单、克隆新单、整单备注、客户日期筛选与历史版本；自带自动化能力清单。需桌面 0.2.2-rc.9 及配套查询接口。",
+            "en": "Add line editing, native pricing, imports into existing quotations, cloning, order notes, filtered queries and version history, with a plugin-owned workflow catalog. Requires Desktop 0.2.2-rc.9 and the matching query services."
+          }
+        },
         {
           "version": "0.1.17",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
