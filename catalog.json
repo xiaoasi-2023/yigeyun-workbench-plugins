@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.16",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.16",
+          "filename": "yigeyun-smart-scheduling-0.1.16.tgz",
+          "sizeBytes": 101557,
+          "sha256": "1258d40001e51abf21ebd41bff57b34d00653c2203e9ed2720d0a858c743f8e9",
+          "publishedAt": "2026-12-23",
+          "notes": {
+            "en": "Round purchase quantities up to whole units and resume stopped scheduling. Persist intent immediately before native writes; verify uncertain saves and confirm an unsaved preparation before retrying. Includes approval read-back and master/product time fixes.",
+            "zh": "请购数量按当前单位向上取整数，修复停止后续跑；原生提交前持久化意图，未核实备料需确认未保存后恢复；包含主单审核回读及主单、产品时间补齐修复。"
+          }
+        },
+        {
           "version": "0.1.14",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.14",
