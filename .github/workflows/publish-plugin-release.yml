@@ -1,6 +1,12 @@
 name: Publish plugin release
 
 on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Plugin tag with a committed release record, for example smart-quotation-v0.1.19'
+        required: true
+        type: string
   push:
     tags:
       - 'smart-quotation-v*'
@@ -11,7 +17,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: plugin-release-${{ github.ref_name }}
+  group: plugin-release-${{ inputs.tag || github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -22,7 +28,7 @@ jobs:
     permissions:
       contents: write
     env:
-      RELEASE_TAG: ${{ github.ref_name }}
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -84,6 +90,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          tag_options=(--verify-tag)
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            tag_options=(--target "$GITHUB_SHA")
+          fi
           gh release create "$RELEASE_TAG" "$RELEASE_ASSET" \
-            --repo "$GITHUB_REPOSITORY" --verify-tag --latest=false \
+            --repo "$GITHUB_REPOSITORY" "${tag_options[@]}" --latest=false \
             --title "$RELEASE_TAG" --notes-file "releases/$RELEASE_TAG.md"
