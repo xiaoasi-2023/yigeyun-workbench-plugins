@@ -159,6 +159,19 @@
     "@yigeyun/smart-quotation": {
       "releases": [
         {
+          "version": "0.1.19",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.19",
+          "filename": "yigeyun-smart-quotation-0.1.19.tgz",
+          "sizeBytes": 422660,
+          "sha256": "ccbf5ba270750ad764cc8a843f3c12f9f66ffb064c47ebb00bfd0f61d6c56a41",
+          "publishedAt": "2026-12-23",
+          "notes": {
+            "zh": "修复嵌入页面生成报价单时滚动检查超时；保存前定位失败明确提示未提交，保留草稿及重复保存保护。",
+            "en": "Fix quotation generation when an embedded view does not render animation frames. Report pre-submit control failures without claiming an uncertain save, while retaining the draft and duplicate-save protection."
+          }
+        },
+        {
           "version": "0.1.18",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-quotation-v0.1.18",
