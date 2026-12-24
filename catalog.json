@@ -198,6 +198,19 @@
     "@yigeyun/smart-quotation": {
       "releases": [
         {
+          "version": "0.1.21",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.21",
+          "filename": "yigeyun-smart-quotation-0.1.21.tgz",
+          "sizeBytes": 427346,
+          "sha256": "e0017a0dc45a893b84d7d574777915d4e646ea9bc2b09797f102c9ec88d2c0e1",
+          "publishedAt": "2026-12-24",
+          "notes": {
+            "zh": "修复生成报价时被短暂弹窗遮罩阻断的问题，自动等待就绪后继续；匹配、导入和保存进度连续显示，持续遮挡时保留草稿并提示继续方式，未核实提交仍防止重复保存。建议同时更新桌面0.2.2-rc.12，获得完整图片工具准入修复。",
+            "en": "Wait for temporary overlays before quotation generation and keep matching, import and save progress active through completion. Retain blocked drafts with a clear continuation step and prevent duplicate saves while outcomes remain uncertain. Update Desktop to 0.2.2-rc.12 as well for the complete image-tool policy fix."
+          }
+        },
+        {
           "version": "0.1.20",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-quotation-v0.1.20",
