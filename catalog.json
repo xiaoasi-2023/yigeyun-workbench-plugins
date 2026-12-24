@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.17",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.17",
+          "filename": "yigeyun-smart-scheduling-0.1.17.tgz",
+          "sizeBytes": 101341,
+          "sha256": "8e13c13a3b6a047ac4c5dbeb4c07b8c6e1cca1efb027ecdcb763e9a360ea6b1f",
+          "publishedAt": "2026-12-24",
+          "notes": {
+            "en": "Clarify plan authorization and continuation of the original scheduling batch. Use native material forecasts and verified completion receipts while retaining window reuse, whole-unit purchase quantities, approval read-back and stop/resume safeguards.",
+            "zh": "梳理排产方案授权与原批次续跑引导，按原生原料预估和真实回执判断进度；保留窗口复用、请购数量向上取整、审核回读及停止后恢复核验。"
+          }
+        },
+        {
           "version": "0.1.16",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.16",
@@ -171,6 +184,19 @@
     },
     "@yigeyun/smart-quotation": {
       "releases": [
+        {
+          "version": "0.1.20",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-quotation-v0.1.20",
+          "filename": "yigeyun-smart-quotation-0.1.20.tgz",
+          "sizeBytes": 425817,
+          "sha256": "b64d275e5e156a334a15240e9511613faa9c6b262480bc1f3c7d750114e30864",
+          "publishedAt": "2026-12-24",
+          "notes": {
+            "zh": "优化报价生成与后续操作引导，修复连续导出图片和Excel的模板判断；已交付格式不再重复推荐，取消或受阻后撤回操作气泡，保留原单版本及店铺隔离核验。",
+            "en": "Improve quotation creation and follow-up guidance. Fix template checks for consecutive image and Excel exports, omit already delivered formats, and retire operation suggestions after cancellation or blocking while preserving document versions and shop isolation."
+          }
+        },
         {
           "version": "0.1.19",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
