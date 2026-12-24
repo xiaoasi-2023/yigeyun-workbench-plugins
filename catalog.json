@@ -4,6 +4,19 @@
     "@yigeyun/smart-scheduling": {
       "releases": [
         {
+          "version": "0.1.18",
+          "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
+          "tag": "smart-scheduling-v0.1.18",
+          "filename": "yigeyun-smart-scheduling-0.1.18.tgz",
+          "sizeBytes": 102405,
+          "sha256": "74ee4e95a43123261e0455f9858990e48c729cc468be3f545db21c09cc709b3c",
+          "publishedAt": "2026-12-24",
+          "notes": {
+            "en": "Recover abandoned execution states after a crash or power loss, resume the original batch in the current conversation, and verify uncertain native submissions before retrying.",
+            "zh": "修复断电或死机后原任务无法继续，启动恢复进度并在当前对话接续；可能已提交的操作先核对，结果未确认时提供明确恢复入口。"
+          }
+        },
+        {
           "version": "0.1.17",
           "enginesDsh": ">=0.2.2-rc.5 <0.3.0",
           "tag": "smart-scheduling-v0.1.17",
